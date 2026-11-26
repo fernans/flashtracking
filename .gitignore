@@ -1,0 +1,19 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*~
+
+# IDE / editor folders
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Flash / build artifacts
+*.cache
+*.pbd
+*.pdom
+RECOVER_*.fla
